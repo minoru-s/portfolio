@@ -133,3 +133,33 @@ Craでは「Settings → Tabs & Links → Views」の **Show four panes as a gri
 ## 使ってみた感想
 
 最初はお気に入りの挙動と翻訳の遅さが結構気になっていたけど、どちらも設定で変えられた。自分と同じように、Arcのスペースと自動アーカイブが気に入っていて、Chrome拡張も使い続けたい人にはCraがおすすめ。
+
+## 2026年12月23日 追記
+
+Arcの最後を見届けた。
+
+冒頭のスクショで「あと3日」と出ていた画面下の赤い帯は、12月20日には「あと2日」、21日には「明日が最終日です」に変わった。
+
+<a href="/portfolio/img/blog/arc-two-days.png" aria-label="12月20日、データの移行期限まであと2日と表示されたArcを拡大" style="display:block;max-width:3104px;margin:1.5rem auto;" target="_blank" rel="noopener"><span style="display:block;position:relative;overflow:hidden;aspect-ratio:1128/160;border-radius:10px;"><img src="/portfolio/img/blog/arc-two-days.png" alt="12月20日、データの移行期限まであと2日と表示されたArc" width="3104" height="1804" loading="lazy" decoding="async" style="position:absolute;display:block;max-width:none;width:275.17730%;height:auto;left:-50.35461%;top:-922.50000%;margin:0;border:none;box-shadow:none;border-radius:0;" /></span></a>
+
+<a href="/portfolio/img/blog/arc-tomorrow.png" aria-label="12月21日、翌日が最終日だと知らせる赤い帯を拡大" style="display:block;max-width:3104px;margin:1.5rem auto;" target="_blank" rel="noopener"><span style="display:block;position:relative;overflow:hidden;aspect-ratio:1128/160;border-radius:10px;"><img src="/portfolio/img/blog/arc-tomorrow.png" alt="12月21日、翌日が最終日だと知らせる赤い帯" width="3104" height="1804" loading="lazy" decoding="async" style="position:absolute;display:block;max-width:none;width:275.17730%;height:auto;left:-50.35461%;top:-922.50000%;margin:0;border:none;box-shadow:none;border-radius:0;" /></span></a>
+
+その21日の夜、翌日には使えなくなるArcを1.177.0から1.178.2にアップデートした。
+
+<a href="/portfolio/img/blog/arc-update-178.png" aria-label="12月21日23時5分、Arc 1.178.2へのアップデート案内を拡大" style="display:block;max-width:1608px;margin:1.5rem auto;" target="_blank" rel="noopener"><span style="display:block;position:relative;overflow:hidden;aspect-ratio:1384/836;border-radius:10px;"><img src="/portfolio/img/blog/arc-update-178.png" alt="12月21日23時5分、Arc 1.178.2へのアップデート案内" width="1608" height="1060" loading="lazy" decoding="async" style="position:absolute;display:block;max-width:none;width:116.18497%;height:auto;left:-8.09249%;top:-9.09091%;margin:0;border:none;box-shadow:none;border-radius:0;" /></span></a>
+
+左下に「Update Complete!」と出ているすぐ横で、明日で使えなくなると念を押されている。
+
+<a href="/portfolio/img/blog/arc-updated.png" aria-label="12月21日23時7分、アップデート完了の通知と最終日の案内が並んだ画面を拡大" style="display:block;max-width:3104px;margin:1.5rem auto;" target="_blank" rel="noopener"><span style="display:block;position:relative;overflow:hidden;aspect-ratio:1350/284;border-radius:10px;"><img src="/portfolio/img/blog/arc-updated.png" alt="12月21日23時7分、アップデート完了の通知と最終日の案内が並んだ画面" width="3104" height="1804" loading="lazy" decoding="async" style="position:absolute;display:block;max-width:none;width:229.92593%;height:auto;left:-8.29630%;top:-483.09859%;margin:0;border:none;box-shadow:none;border-radius:0;" /></span></a>
+
+12月22日の朝、Arcで[Arcの公式サイト](https://arc.net/)を開いてみた。
+
+<a href="/portfolio/img/blog/arc-farewell.png" aria-label="12月22日10時16分、いつものサイドバーの横に表示された「A farewell to Arc」を拡大" style="display:block;max-width:3104px;margin:1.5rem auto;" target="_blank" rel="noopener"><span style="display:block;position:relative;overflow:hidden;aspect-ratio:2880/1580;border-radius:10px;"><img src="/portfolio/img/blog/arc-farewell.png" alt="12月22日10時16分、いつものサイドバーの横に表示された「A farewell to Arc」" width="3104" height="1804" loading="lazy" decoding="async" style="position:absolute;display:block;max-width:none;width:107.77778%;height:auto;left:-3.88889%;top:-4.81013%;margin:0;border:none;box-shadow:none;border-radius:0;" /></span></a>
+
+日付が変わって23日の0時35分には、いつものサイドバーもタブもなくなっていて、左側に「Thank you for using Arc」、右側には手書きのサインがずらっと並んでいた。
+
+<a href="/portfolio/img/blog/arc-thank-you.png" aria-label="12月23日0時35分、Arcの利用終了後の画面を拡大" style="display:block;max-width:2784px;margin:1.5rem auto;" target="_blank" rel="noopener"><span style="display:block;position:relative;overflow:hidden;aspect-ratio:2560/1600;border-radius:10px;"><img src="/portfolio/img/blog/arc-thank-you.png" alt="12月23日0時35分、Arcの利用終了後の画面" width="2784" height="1824" loading="lazy" decoding="async" style="position:absolute;display:block;max-width:none;width:108.75000%;height:auto;left:-4.37500%;top:-4.75000%;margin:0;border:none;box-shadow:none;border-radius:0;" /></span></a>
+
+この記事を読み返してみると、Arcそっくりのブラウザに乗り換えた上に、印刷画面をArcと同じにするためにわざわざChrome拡張まで用意している。我ながら、よっぽどArcが好きだったんだなと思う。
+
+今までありがとう、Arc。
