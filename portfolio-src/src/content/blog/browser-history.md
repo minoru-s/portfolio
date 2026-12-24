@@ -1,8 +1,8 @@
 ---
 title: "IEからArcまで、2003年生まれのブラウザ遍歴"
 date: 2026-09-21
-tags: ["PC", "ブラウザ", "Chrome", "Arc", "Windows"]
-summary: "ChromeやFirefoxから、Lunascape、Cent Browserまで。学校の貸与PCで使えるブラウザを探していた頃の話と、今の使い分けを振り返る。"
+tags: ["PC", "ブラウザ", "Chrome", "Arc", "Windows", "Dia", "Cra"]
+summary: "学校の貸与PCになぜかインストールできたOperaやLunascape、大学時代に出会ったArc。Arcのサービス終了でDiaとCraを試した話も含めて、これまで使ってきたブラウザを振り返る。"
 thumbnail: "/img/blog/browser-history-v2.png"
 draft: false
 ---
@@ -11,31 +11,38 @@ draft: false
 
 Chrome、Firefox、Safariといった定番だけでなく、Lunascape、Cent Browser、Kinza、Sleipnirなど、並べてみると随分いろいろ試していた。
 
-特に中高時代は、学校の貸与PCに入っていたブラウザが古く、うまく表示できないWebサイトが増えていた。しかも、アプリのインストールには制限がある。そこで、インストールできて、ちゃんとWebサイトが見られるブラウザを探し回っていた。
+このうちいくつかは、中高時代に学校の貸与PCで使えるブラウザを探し回っていて見つけたものだ。
 
-ブラウザそのものが趣味だったというより、必要に迫られて試しているうちに、使ったことのあるブラウザが増えていった感じだ。
+<aside role="note" aria-label="記事の更新" style="display:flex;flex-wrap:wrap;align-items:baseline;gap:0.25rem 1rem;margin:1.5rem 0 0.875rem;padding:0.8rem 1rem;border:1px solid rgba(102,80,158,0.22);border-radius:12px;background:rgba(115,89,177,0.06);color:#454157;font-size:0.875rem;line-height:1.7;">
+  <time datetime="2026-12-24" style="color:#605282;font-weight:600;white-space:nowrap;">2026年12月24日</time>
+  <span>Arcの移行先として試した<span style="display:inline-block;"><a href="#dia">Dia</a>と<a href="#cra">Cra</a>を追記しました。</span></span>
+</aside>
 
-<p style="font-size:12px;color:#747b8c;line-height:1.8;">掲載しているスクリーンショットは2026年9月に撮影したものです。IEは仮想マシンで起動した画面です。</p>
+<p style="font-size:12px;color:#747b8c;line-height:1.8;">スクリーンショットはDiaとCraが2026年12月、それ以外は同年9月に撮影したものです。IEは仮想マシンで起動した画面です。</p>
 
-## 最初はInternet Explorerだった
+## 小学生時代<span id="最初はinternet-explorerだった"></span>
+
+### Internet Explorer
 
 小学生の頃は、Windows XPでInternet Explorerを使っていた。
 
-当時の自分にとって、インターネットを見るための入口といえばInternet Explorerだった。ブラウザを選ぶという発想もあまりなく、最初から入っているものをそのまま使っていた。
+当時はブラウザを選ぶという発想もなく、最初から入っているものをそのまま使っていた。
 
 <figure>
-<a href="/portfolio/img/blog/browser-ie.png" target="_blank" rel="noopener"><img src="/portfolio/img/blog/browser-ie.png" alt="仮想マシンのWindows XPで起動したInternet Explorer。「ページを表示できません」と表示されている。" loading="lazy" /></a>
+<a href="/portfolio/img/blog/browser-ie.png" target="_blank" rel="noopener"><img src="/portfolio/img/blog/browser-ie.png" alt="仮想マシンのWindows XPで起動したInternet Explorer。「ページを表示できません」と表示されている。" width="2397" height="1707" loading="lazy" /></a>
 <figcaption>小学生の頃に使っていたWindows XPのInternet Explorer。今回、仮想マシンで起動して撮影した。</figcaption>
 </figure>
 
-中高時代も、貸与PCに入っていたInternet Explorerを使っていた。ただ、こちらはバージョンが古く、新しいWebサイトをうまく表示できないことが増えていった。
+## 中高時代：学校PCで使えるブラウザを探す
+
+中高時代、学校から貸与されたPCにもInternet Explorerが入っていた。ただ、バージョンが古くて、うまく表示できないWebサイトがだんだん増えてきた。
 
 <figure>
-<a href="/portfolio/img/blog/browser-ie-win7.png" target="_blank" rel="noopener"><img src="/portfolio/img/blog/browser-ie-win7.png" alt="Windows 7のInternet ExplorerでYouTubeを開くと、「ブラウザをアップデートしてください」と表示された。" loading="lazy" /></a>
+<a href="/portfolio/img/blog/browser-ie-win7.png" target="_blank" rel="noopener"><img src="/portfolio/img/blog/browser-ie-win7.png" alt="Windows 7のInternet ExplorerでYouTubeを開くと、「ブラウザをアップデートしてください」と表示された。" width="2880" height="1636" loading="lazy" /></a>
 <figcaption>こちらは仮想マシンで起動したWindows 7のInternet Explorer。今回YouTubeを開くと、「ブラウザをアップデートしてください」と表示された。<br /><span style="font-size:11px;">表示ページ：<a href="https://www.youtube.com/supported_browsers">YouTubeの対応ブラウザ案内</a></span></figcaption>
 </figure>
 
-## 中高時代：学校PCで使えるブラウザを探す
+別のブラウザを入れれば済む話なのだが、学校のPCなのでアプリのインストールにも制限がある。ところが、いろいろ試してみるとなぜかインストールできるものもあった。
 
 ### Firefox
 
@@ -46,7 +53,7 @@ Chromeとは見た目も操作感も少し違い、「別のブラウザを使�
 学校の貸与PCにも入っていたが、Internet Explorerと同じく、古いバージョンのままだった。Firefox自体が悪いというより、更新されないまま使い続けなければならないのがつらかった。
 
 <figure>
-<a href="/portfolio/img/blog/browser-firefox.png" target="_blank" rel="noopener"><img src="/portfolio/img/blog/browser-firefox.png" alt="FirefoxでWikipediaを開いたところ。" loading="lazy" /></a>
+<a href="/portfolio/img/blog/browser-firefox.png" target="_blank" rel="noopener"><img src="/portfolio/img/blog/browser-firefox.png" alt="FirefoxでWikipediaを開いたところ。" width="2880" height="1702" loading="lazy" /></a>
 <figcaption>FirefoxでWikipediaを開いたところ。<br /><span style="font-size:11px;">表示ページ：<a href="https://ja.wikipedia.org/wiki/Mozilla_Firefox">Wikipedia「Mozilla Firefox」</a></span></figcaption>
 </figure>
 
@@ -61,7 +68,7 @@ Firefoxと同じく、中高時代に長く使っていた。
 好みで選んだというより、「インストールできて、Webサイトがちゃんと表示される」というだけで救世主だった。
 
 <figure>
-<a href="/portfolio/img/blog/browser-opera.png" target="_blank" rel="noopener"><img src="/portfolio/img/blog/browser-opera.png" alt="Operaの画面。左側には各種機能やサービスのアイコンが並ぶ。" loading="lazy" /></a>
+<a href="/portfolio/img/blog/browser-opera.png" target="_blank" rel="noopener"><img src="/portfolio/img/blog/browser-opera.png" alt="Operaの画面。左側には各種機能やサービスのアイコンが並ぶ。" width="2880" height="1702" loading="lazy" /></a>
 <figcaption>Operaの画面。左側には各種機能やサービスのアイコンが並ぶ。<br /><span style="font-size:11px;">表示ページ：<a href="https://ja.wikipedia.org/wiki/Opera">Wikipedia「Opera」</a></span></figcaption>
 </figure>
 
@@ -89,15 +96,13 @@ Lunascapeと並んで、長く使っていたブラウザ。
 
 ## 少し寄り道：そのほかに使ってきたブラウザ
 
-スマートフォンやMacで使ったブラウザもあれば、試しただけで終わったものもある。ここで、そのあたりの話も振り返っておきたい。
+ここだけは順不同。スマートフォンで使っていたものもあれば、インストールして数日で使わなくなったものもある。
 
 ### Android標準ブラウザ
 
 最初に使っていたAndroidスマートフォンに入っていたブラウザ。
 
 当時は当たり前に使っていたが、今となっては、使い心地をあまり思い出せない。Chromeへ移行してから困った記憶もない。
-
-使っていたことは覚えているのに、具体的な印象がほとんど残っていない。
 
 ### Safari
 
@@ -110,7 +115,7 @@ Macを使い始めた頃に使っていた。
 メインにはならなかったが、そういう便利さは覚えている。
 
 <figure>
-<a href="/portfolio/img/blog/browser-safari.png" target="_blank" rel="noopener"><img src="/portfolio/img/blog/browser-safari.png" alt="Safariの画面。アドレスバーやタブの配置にも、ほかのブラウザとの違いがある。" loading="lazy" /></a>
+<a href="/portfolio/img/blog/browser-safari.png" target="_blank" rel="noopener"><img src="/portfolio/img/blog/browser-safari.png" alt="Safariの画面。アドレスバーやタブの配置にも、ほかのブラウザとの違いがある。" width="2880" height="1572" loading="lazy" /></a>
 <figcaption>Safariの画面。アドレスバーやタブの配置にも、ほかのブラウザとの違いがある。<br /><span style="font-size:11px;">表示ページ：<a href="https://ja.wikipedia.org/wiki/Safari">Wikipedia「Safari」</a></span></figcaption>
 </figure>
 
@@ -123,7 +128,7 @@ Macを使い始めた頃に使っていた。
 悪い印象はない。単純に、当時の自分には合わなかった。
 
 <figure>
-<a href="/portfolio/img/blog/browser-vivaldi.png" target="_blank" rel="noopener"><img src="/portfolio/img/blog/browser-vivaldi.png" alt="Vivaldiの画面。ワークスペースやサイドパネルなど、操作項目が多い。" loading="lazy" /></a>
+<a href="/portfolio/img/blog/browser-vivaldi.png" target="_blank" rel="noopener"><img src="/portfolio/img/blog/browser-vivaldi.png" alt="Vivaldiの画面。ワークスペースやサイドパネルなど、操作項目が多い。" width="2880" height="1703" loading="lazy" /></a>
 <figcaption>Vivaldiの画面。ワークスペースやサイドパネルなど、操作項目が多い。<br /><span style="font-size:11px;">表示ページ：<a href="https://ja.wikipedia.org/wiki/Vivaldi_(%E3%82%A6%E3%82%A7%E3%83%96%E3%83%96%E3%83%A9%E3%82%A6%E3%82%B6)">Wikipedia「Vivaldi（ウェブブラウザ）」</a></span></figcaption>
 </figure>
 
@@ -144,46 +149,86 @@ Macを使い始めた頃に使っていた。
 悪用はしていない、とだけ書いておく。
 
 <figure>
-<a href="/portfolio/img/blog/browser-tor.png" target="_blank" rel="noopener"><img src="/portfolio/img/blog/browser-tor.png" alt="Tor Browserの接続前の画面。まだネットワークには接続していない。" loading="lazy" /></a>
+<a href="/portfolio/img/blog/browser-tor.png" target="_blank" rel="noopener"><img src="/portfolio/img/blog/browser-tor.png" alt="Tor Browserの接続前の画面。まだネットワークには接続していない。" width="2880" height="1701" loading="lazy" /></a>
 <figcaption>Tor Browserの接続前の画面。まだネットワークには接続していない。</figcaption>
 </figure>
 
-## 現在：Arcをメインに、用途で使い分ける
-
-### Arc
-
-現在のメインブラウザ。
-
-自分はタブを大量に開いたままにしがちで、気づくとブラウザの上部がタブで埋め尽くされている。
-
-Arcで気に入っているのは、一定時間が経つとタブが自動的に閉じられること。残しておきたいタブを置くエリアがあり、そこに置いていないタブは、いつまでも開きっぱなしにならない。
-
-自分でこまめに整理しなくても、タブが溜まり続けない。この仕組みが自分には合っている。最初は独特な操作に戸惑ったが、慣れてからはかなり好きになった。
-
-ほかのブラウザに戻ると、横一列に並んだタブが窮屈に感じることもある。
-
-![Arcの画面。左側のサイドバーにタブやお気に入りが並ぶ。](/portfolio/img/blog/browser-arc.png)
-
-### Google Chrome
-
-Windowsをセットアップしたら、とりあえずEdgeを開いてChromeをインストールする。
-
-特別に面白い機能があるから選んでいるわけではない。ただ、普段使うWebサービスで困ることが少ない。ブラウザに迷ったら、ひとまずChromeを入れておけばいいと思っている。
-
-なんだかんだで頼りにしているブラウザだ。スマートフォンでも長く使っている。
-
-![Google Chromeの画面。ウィンドウ上部にタブが横に並ぶ。](/portfolio/img/blog/browser-chrome.png)
-
 ### Microsoft Edge
 
-一方のEdgeはというと、「Windowsをセットアップした直後に一度だけ開くもの」という印象がなかなか抜けない。
+年に1回くらい使っている。
+
+Windowsをセットアップして、Google Chromeをダウンロードするときに。
 
 Microsoftには少し申し訳ない。
 
 <figure>
-<a href="/portfolio/img/blog/browser-edge-search.png" target="_blank" rel="noopener"><img src="/portfolio/img/blog/browser-edge-search.png" alt="Chromeを検索すると、検索結果の上にはEdgeの案内が。" loading="lazy" /></a>
+<a href="/portfolio/img/blog/browser-edge-search.png" target="_blank" rel="noopener"><img src="/portfolio/img/blog/browser-edge-search.png" alt="Chromeを検索すると、検索結果の上にはEdgeの案内が。" width="2880" height="1702" loading="lazy" /></a>
 <figcaption>Chromeを検索すると、検索結果の上にはEdgeの案内が。<br /><span style="font-size:11px;">表示ページ：<a href="https://www.bing.com/search?q=Google+Chrome">Bingの検索結果</a></span></figcaption>
 </figure>
+
+## 大学時代：Arcとの出会い<span id="現在arcをメインに用途で使い分ける"></span>
+
+### Arc
+
+Arcに乗り換えるまでは、Google Chromeをメインで使っていた。
+
+自分はとにかくタブを開きっぱなしにする。Chromeでは用途ごとにウィンドウを分けていたのだが、それぞれのウィンドウでまた大量にタブを開く。重いし、何よりデスクトップがとっ散らかるのが嫌だった。
+
+そんな自分にとって、Arcのスペース機能は革命的だった。
+
+![Arcの画面。左側のサイドバーにタブやお気に入りが並ぶ。](/portfolio/img/blog/browser-arc.png)
+
+スペースを切り替えると、左側に並んでいるタブがごっそり入れ替わる。今までウィンドウをいくつも開いてやっていたことが、1つのウィンドウで済むようになった。
+
+しかも、しばらく見ていないタブは勝手にアーカイブしてくれる。残しておきたいものだけピン留めしておけば、あとはいくら開きっぱなしにしてもいい。
+
+すっかり気に入ってメインで使っていたのだが、2026年12月22日でArcはサービスを終了した。前日の夜、明日までしか使えないと分かっていながら、律儀に[最後のアップデート](/portfolio/img/blog/arc-updated.png)までした。
+
+23日の午前0時過ぎにArcを開くと、[「Thank you for using Arc」と書かれた画面](/portfolio/img/blog/arc-thank-you.png)が出た。いつものサイドバーもタブもなく、もうブラウザとしては起動できなかった。
+
+これだけいろいろなブラウザを使ってきたが、正直、Arcはずっと使い続けたかった。
+
+### Dia
+
+これは自分には合わなかった。
+
+Arcの開発元が乗り換え先として勧めていたので使ってみたのだが、どうにもAIの主張が強い。
+
+<a href="/portfolio/img/blog/browser-dia.png" target="_blank" rel="noopener"><img src="/portfolio/img/blog/browser-dia.png" alt="Diaのチャット画面" width="3104" height="1810" loading="lazy" decoding="async" /></a>
+
+AIとチャットしたければ、サイドバーにピン留めしているAIの中から好きなものを選んで使う。中には課金しているものもある。
+
+新しいタブを開きたいだけなのに、なんでブラウザのほうからAIとのチャットに誘導されるんだろうか。
+
+自分にとってブラウザは、インターネットを快適に使うための道具だ。いつどのAIを使うかはこっちで決めるので、普段の操作に割り込んでこないでほしい。
+
+## 現在も使っているブラウザ
+
+### Cra
+
+Arcのサービス終了を機に、メインブラウザをCraに変えた。Arcで気に入っていたスペースもタブの自動アーカイブも、引き続き使える。
+
+下のスクショは、Arcからタブをインポートした状態のCra。[Arcの画面](#arc)と見比べてもらうと分かるが、見た目もほぼ同じ。
+
+<a href="/portfolio/img/blog/browser-cra.png" target="_blank" rel="noopener"><img src="/portfolio/img/blog/browser-cra.png" alt="Arcからタブを引き継いだCra。左のサイドバーにお気に入りやスペースが並ぶ。" width="3104" height="1804" loading="lazy" decoding="async" /></a>
+
+正直、入れた初日はところどころ動作が微妙だった。そこから何度もアップデートがあって、そのたびに少しずつ使い勝手がよくなっている。
+
+特に気になったのが、お気に入りのタブがスペースごとに別々に開くのと、ページ翻訳が遅いこと。Arcだとページの下の方まで一瞬で翻訳されていたのに、Craだと上からちょっとずつ日本語になっていく。これが結構まどろっこしい。
+
+で、この2つは設定を変えたらあっさり直った。今は使い勝手もほぼArcと同じで、かなり満足している。
+
+移行の手順や、どの設定を変えたかは別の記事にまとめた。
+
+[Arcの移行先にCraを選んだ理由と、最初に変えた設定](/portfolio/blog/arc-to-cra/)
+
+### Google Chrome
+
+PCではサブに回ったが、スマホでは今もChromeを使っている。
+
+普段使うWebサービスで困ることが少ないので、ブラウザに迷ったらひとまずChromeを入れておけばいいと思っている。なんだかんだで長い付き合いだ。
+
+![Google Chromeの画面。ウィンドウ上部にタブが横に並ぶ。](/portfolio/img/blog/browser-chrome.png)
 
 ### Brave
 
@@ -198,20 +243,16 @@ Microsoftには少し申し訳ない。
 <figcaption>BraveでWikipediaを開いたところ。<br /><span style="font-size:11px;">表示ページ：<a href="https://ja.wikipedia.org/wiki/Brave_(%E3%82%A6%E3%82%A7%E3%83%96%E3%83%96%E3%83%A9%E3%82%A6%E3%82%B6)">Wikipedia「Brave（ウェブブラウザ）」</a></span></figcaption>
 </figure>
 
-## 番外編：ChatGPT（Codex）アプリの内蔵ブラウザ
+### Codex内蔵ブラウザ<span id="番外編chatgptcodexアプリの内蔵ブラウザ"></span>
 
-最近は、ChatGPT（Codex）アプリに内蔵されたブラウザもちょこちょこ使い始めている。
+最近はCodexアプリの内蔵ブラウザもちょこちょこ使っている。
 
-既存のブラウザからデータをインポートできるので、使い始めるときの手間が少ない。
-
-特に便利なのは、自分で進めていた調べ物やタスクを、途中からそのままChatGPT（Codex）に引き継いでもらえることだ。ブラウザで作業している流れのまま、必要なところからAIに任せられる。この引き継ぎのスムーズさが気に入っている。
+自分で調べ物をしている途中で、今開いているページをそのままCodexに見てもらい、続きの作業を頼める。どこまで自分でやって、どこから任せるかを自分で決められるのが気に入っている。
 
 ## 結局、ブラウザに何を求めているのか
 
-中高時代に重視していたのは、学校PCへインストールできることと、Webサイトがちゃんと表示されることだった。Opera、Lunascape、Cent Browserを長く使ったのも、その条件を満たしていたからだ。
+中高時代は、学校のPCにインストールできて、見たいサイトがちゃんと表示されればそれでよかった。
 
-今はタブが自動的に閉じられて溜まり続けないArcをメインにしつつ、Chromeも使い、広告の多いサイトではBraveを開いている。昔は「使えるかどうか」が先だったが、今は「どう使いたいか」で選べるようになった。
+それが今回、Arcの乗り換え先を探してみたら、スペースもタブの自動アーカイブも欲しいし、自作のChrome拡張もそのまま使いたい。新しいタブを開くたびにAIが出てくるのも困る。
 
-今後もArcを使い続けるのか、また別のブラウザへ移るのかは分からない。
-
-ただ、Windowsをセットアップしたら、まずEdgeでChromeをインストールする。その習慣だけは、しばらく変わらなさそうだ。
+我ながら随分と注文が増えたなと思う。
