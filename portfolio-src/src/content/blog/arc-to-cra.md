@@ -134,7 +134,7 @@ Craでは「Settings → Tabs & Links → Views」の **Show four panes as a gri
 
 最初はお気に入りの挙動と翻訳の遅さが結構気になっていたけど、どちらも設定で変えられた。自分と同じように、Arcのスペースと自動アーカイブが気に入っていて、Chrome拡張も使い続けたい人にはCraがおすすめ。
 
-## 2026年12月23日 追記
+<h2 id="2026年12月23日-追記" style="display:flex;align-items:center;gap:0.8rem;flex-wrap:wrap;margin:clamp(3.5rem,8vw,5rem) 0 1.25rem;padding-top:clamp(1.75rem,4vw,2.25rem);border-top:2px solid #a69bc4;line-height:1.5;"><span style="background:#60459b;color:#fff;border-radius:6px;padding:0.22em 0.7em;font-size:1rem;font-weight:700;letter-spacing:0.08em;">追記</span> <time datetime="2026-12-23" style="color:#574f6a;font-size:0.9375rem;font-weight:500;font-variant-numeric:tabular-nums;">2026年12月23日</time></h2>
 
 Arcの最後を見届けた。
 
