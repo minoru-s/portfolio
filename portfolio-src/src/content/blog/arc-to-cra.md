@@ -32,7 +32,7 @@ Arcにしてからはウィンドウ1つで済むようになった。サイド�
 
 <a href="/portfolio/img/blog/arc-to-cra.png" aria-label="Dockに並ぶArcとCraを拡大" style="display:block;max-width:340px;margin:1.5rem auto;" target="_blank" rel="noopener"><img src="/portfolio/img/blog/arc-to-cra.png" alt="Dockに並ぶArcとCra" width="452" height="306" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;margin:0 auto;" /></a>
 
-以下、Mac版のCra 1.0.2での話。
+移行時に使ったのはMac版のCra 1.0.2。スクショは当時のものなので英語だが、[1.0.5からは日本語でも使える](#メニューや設定が日本語に対応した)。
 
 ## Arcからの移行
 
@@ -129,6 +129,17 @@ Arcで4ページを横に並べると、1ページあたりの幅は画面の4�
 Craでは「Settings → Tabs & Links → Views」の **Show four panes as a grid** をオンにすると、[田の字に4分割](https://crabrowser.app/release-notes/0-1-65-reader-translate-on-your-mac-safaris-engine-for-any-site)できる。製品のスペック表を何枚か開いて見比べるときなんかは、この方が見やすい。
 
 <a href="/portfolio/img/blog/cra-split-grid.jpg" aria-label="Split Viewで青く強調されたShow four panes as a gridの位置。スイッチはオンにする前の状態を拡大" style="display:block;max-width:1728px;margin:1.5rem auto;" target="_blank" rel="noopener"><span style="display:block;position:relative;overflow:hidden;aspect-ratio:1180/752;border-radius:10px;"><img src="/portfolio/img/blog/cra-split-grid.jpg" alt="Split Viewで青く強調されたShow four panes as a gridの位置。スイッチはオンにする前の状態" width="1728" height="1300" loading="lazy" decoding="async" style="position:absolute;display:block;max-width:none;width:146.44068%;height:auto;left:-38.47458%;top:-70.47872%;margin:0;border:none;box-shadow:none;border-radius:0;" /></span></a>
+
+### メニューや設定が日本語に対応した
+
+この記事を書いた6日後、[12月26日のアップデート（Cra 1.0.5）](https://crabrowser.app/release-notes/1-0-5-french-japanese-and-ukrainian-and-hundreds-of-fixes)で、メニューや設定画面が日本語に対応した。
+
+上で紹介した「最初に変えた2つの設定」も、日本語だとこうなっている。
+
+- Share Favorites across Spaces → **お気に入りをスペース間で共有**
+- Translate with Google → **Googleで翻訳**
+
+Arcは最後まで英語のまま使っていたので、こういう細かい設定まで日本語で読めるのはありがたい。これはArcと比べても明確な進歩だと思う。
 
 ## 使ってみた感想
 
